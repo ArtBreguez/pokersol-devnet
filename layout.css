@@ -44,14 +44,56 @@
 .purse-5{--bx:64.29%;--by:55.34%;--chip:2.247cqw}
 .to-5{--x:64.30%;--y:55.22%;--chip:2.682cqw}
 .pot-at{--px:50.00%;--py:49.93%}
-.smoke{left:25.97%;top:65.51%}
-.ashtray{left:21.875%;top:63.056%;width:8.854%;height:13.241%}
-.place-1{left:26.458%;top:47.037%;width:6.927%;height:14.259%}
-.place-2{left:32.812%;top:31.574%;width:5.729%;height:13.981%}
-.place-3{left:41.823%;top:31.852%;width:16.302%;height:9.167%}
-.place-4{left:61.458%;top:32.778%;width:5.729%;height:12.778%}
-.place-5{left:66.615%;top:44.074%;width:6.823%;height:17.222%}
-.glass{left:70.469%;top:58.889%;width:6.979%;height:13.148%}
+.drink-0{left:69.792%;top:50.278%;width:9.010%;height:21.759%}
+.smoke-0{left:19.219%;top:58.519%;width:13.646%;height:16.019%}
+.charm-0{left:36.719%;top:76.296%;width:6.302%;height:10.185%}
+.drink-1{left:25.729%;top:41.944%;width:7.500%;height:18.241%}
+.smoke-1{left:25.990%;top:45.370%;width:10.625%;height:11.296%}
+.charm-1{left:32.292%;top:54.630%;width:4.896%;height:6.852%}
+.drink-2{left:32.656%;top:30.463%;width:5.625%;height:13.611%}
+.smoke-2{left:28.438%;top:40.463%;width:9.583%;height:9.722%}
+.charm-2{left:34.948%;top:42.685%;width:4.062%;height:5.278%}
+.drink-3{left:53.073%;top:27.130%;width:4.896%;height:12.407%}
+.smoke-3{left:40.625%;top:32.778%;width:7.865%;height:7.593%}
+.charm-3{left:48.229%;top:36.111%;width:3.542%;height:4.537%}
+.drink-4{left:61.719%;top:30.463%;width:5.625%;height:13.611%}
+.smoke-4{left:61.979%;top:40.463%;width:9.583%;height:9.722%}
+.charm-4{left:60.990%;top:42.685%;width:4.062%;height:5.278%}
+.drink-5{left:66.771%;top:41.944%;width:7.500%;height:18.241%}
+.smoke-5{left:63.385%;top:45.370%;width:10.625%;height:11.296%}
+.charm-5{left:62.813%;top:54.630%;width:4.896%;height:6.852%}
+.puff-0-1{left:25.98%;top:65.65%}
+.puff-0-2{left:24.01%;top:65.27%}
+.puff-1-1{left:31.13%;top:50.65%}
+.puff-1-2{left:29.56%;top:50.40%}
+.puff-2-1{left:33.04%;top:45.08%}
+.puff-2-2{left:31.62%;top:44.87%}
+.puff-3-1{left:44.23%;top:36.50%}
+.puff-3-2{left:43.03%;top:36.35%}
+.puff-4-1{left:66.01%;top:45.08%}
+.puff-4-2{left:64.50%;top:44.87%}
+.puff-5-1{left:67.81%;top:50.65%}
+.puff-5-2{left:66.13%;top:50.40%}
+.room-penthouse .scenery{background-image:url("art/back-penthouse-l.webp")}
+.room-penthouse .table-layer{background-image:url("art/front-penthouse-l.webp")}
+.room-penthouse .welcome::before{background-image:url("art/door-penthouse-l.webp")}
+.room-penthouse .lobby{background-image:linear-gradient(rgb(5 6 10 / 0.7), rgb(5 6 10 / 0.93)),url("art/back-penthouse-l.webp")}
+.room-penthouse .fx{left:0.000%;top:0.556%;width:100.000%;height:32.407%}
+.room-club .scenery{background-image:url("art/back-club-l.webp")}
+.room-club .table-layer{background-image:url("art/front-club-l.webp")}
+.room-club .welcome::before{background-image:url("art/door-club-l.webp")}
+.room-club .lobby{background-image:linear-gradient(rgb(5 6 10 / 0.7), rgb(5 6 10 / 0.93)),url("art/back-club-l.webp")}
+.room-club .fx{left:40.729%;top:11.852%;width:18.542%;height:21.574%}
+.room-lagoon .scenery{background-image:url("art/back-lagoon-l.webp")}
+.room-lagoon .table-layer{background-image:url("art/front-lagoon-l.webp")}
+.room-lagoon .welcome::before{background-image:url("art/door-lagoon-l.webp")}
+.room-lagoon .lobby{background-image:linear-gradient(rgb(5 6 10 / 0.7), rgb(5 6 10 / 0.93)),url("art/back-lagoon-l.webp")}
+.room-lagoon .fx{left:30.833%;top:16.111%;width:43.542%;height:57.500%}
+.room-neon .scenery{background-image:url("art/back-neon-l.webp")}
+.room-neon .table-layer{background-image:url("art/front-neon-l.webp")}
+.room-neon .welcome::before{background-image:url("art/door-neon-l.webp")}
+.room-neon .lobby{background-image:linear-gradient(rgb(5 6 10 / 0.7), rgb(5 6 10 / 0.93)),url("art/back-neon-l.webp")}
+.room-neon .fx{left:0.000%;top:0.556%;width:100.000%;height:33.241%}
 @media (max-aspect-ratio: 1/1) {
   .stage{--d:107.225cqw;--cy:48.00%;--ratio:1080/1920}
   .board-0{--x:-14.624cqw;--y:18.811cqw;--w:6.855cqw;--h:9.597cqw;--tilt:1.00deg;--rz:0.0deg}
@@ -98,12 +140,54 @@
   .purse-5{--bx:66.08%;--by:48.14%;--chip:3.424cqw}
   .to-5{--x:66.09%;--y:48.11%;--chip:4.086cqw}
   .pot-at{--px:50.00%;--py:44.93%}
-  .smoke{left:22.26%;top:68.90%}
-  .ashtray{left:16.574%;top:66.094%;width:13.241%;height:12.760%}
-  .place-1{left:23.611%;top:45.573%;width:7.870%;height:7.135%}
-  .place-2{left:29.537%;top:30.469%;width:6.481%;height:7.344%}
-  .place-3{left:40.000%;top:27.865%;width:19.815%;height:6.042%}
-  .place-4{left:63.981%;top:30.781%;width:6.481%;height:7.031%}
-  .place-5{left:68.519%;top:45.365%;width:7.500%;height:7.344%}
-  .glass{left:72.222%;top:66.094%;width:10.556%;height:8.385%}
+  .drink-0{left:70.556%;top:63.698%;width:16.204%;height:10.573%}
+  .smoke-0{left:11.481%;top:63.594%;width:22.407%;height:13.438%}
+  .charm-0{left:35.556%;top:67.604%;width:8.611%;height:5.781%}
+  .drink-1{left:22.500%;top:44.427%;width:8.889%;height:6.927%}
+  .smoke-1{left:22.315%;top:42.188%;width:12.315%;height:6.667%}
+  .charm-1{left:30.556%;top:49.010%;width:5.463%;height:3.542%}
+  .drink-2{left:28.611%;top:30.156%;width:7.222%;height:6.198%}
+  .smoke-2{left:25.000%;top:35.208%;width:11.111%;height:5.833%}
+  .charm-2{left:31.389%;top:36.771%;width:4.722%;height:3.073%}
+  .drink-3{left:53.889%;top:26.458%;width:6.296%;height:5.938%}
+  .smoke-3{left:38.241%;top:28.021%;width:9.815%;height:5.104%}
+  .charm-3{left:47.870%;top:30.625%;width:4.259%;height:2.812%}
+  .drink-4{left:64.167%;top:30.156%;width:7.222%;height:6.198%}
+  .smoke-4{left:63.889%;top:35.208%;width:11.111%;height:5.833%}
+  .charm-4{left:63.889%;top:36.771%;width:4.722%;height:3.073%}
+  .drink-5{left:68.611%;top:44.427%;width:8.889%;height:6.927%}
+  .smoke-5{left:65.370%;top:42.188%;width:12.315%;height:6.667%}
+  .charm-5{left:63.981%;top:49.010%;width:5.463%;height:3.542%}
+  .puff-0-1{left:22.29%;top:68.93%}
+  .puff-0-2{left:18.90%;top:68.54%}
+  .puff-1-1{left:28.15%;top:45.07%}
+  .puff-1-2{left:26.29%;top:44.91%}
+  .puff-2-1{left:30.21%;top:37.80%}
+  .puff-2-2{left:28.53%;top:37.66%}
+  .puff-3-1{left:42.72%;top:30.34%}
+  .puff-3-2{left:41.20%;top:30.23%}
+  .puff-4-1{left:68.68%;top:37.80%}
+  .puff-4-2{left:66.94%;top:37.66%}
+  .puff-5-1{left:70.63%;top:45.07%}
+  .puff-5-2{left:68.70%;top:44.91%}
+  .room-penthouse .scenery{background-image:url("art/back-penthouse-p.webp")}
+  .room-penthouse .table-layer{background-image:url("art/front-penthouse-p.webp")}
+  .room-penthouse .welcome::before{background-image:url("art/door-penthouse-p.webp")}
+  .room-penthouse .lobby{background-image:linear-gradient(rgb(5 6 10 / 0.7), rgb(5 6 10 / 0.93)),url("art/back-penthouse-p.webp")}
+  .room-penthouse .fx{left:0.000%;top:0.000%;width:100.000%;height:16.771%}
+  .room-club .scenery{background-image:url("art/back-club-p.webp")}
+  .room-club .table-layer{background-image:url("art/front-club-p.webp")}
+  .room-club .welcome::before{background-image:url("art/door-club-p.webp")}
+  .room-club .lobby{background-image:linear-gradient(rgb(5 6 10 / 0.7), rgb(5 6 10 / 0.93)),url("art/back-club-p.webp")}
+  .room-club .fx{left:35.000%;top:6.250%;width:30.000%;height:11.250%}
+  .room-lagoon .scenery{background-image:url("art/back-lagoon-p.webp")}
+  .room-lagoon .table-layer{background-image:url("art/front-lagoon-p.webp")}
+  .room-lagoon .welcome::before{background-image:url("art/door-lagoon-p.webp")}
+  .room-lagoon .lobby{background-image:linear-gradient(rgb(5 6 10 / 0.7), rgb(5 6 10 / 0.93)),url("art/back-lagoon-p.webp")}
+  .room-lagoon .fx{left:24.352%;top:0.000%;width:58.241%;height:31.875%}
+  .room-neon .scenery{background-image:url("art/back-neon-p.webp")}
+  .room-neon .table-layer{background-image:url("art/front-neon-p.webp")}
+  .room-neon .welcome::before{background-image:url("art/door-neon-p.webp")}
+  .room-neon .lobby{background-image:linear-gradient(rgb(5 6 10 / 0.7), rgb(5 6 10 / 0.93)),url("art/back-neon-p.webp")}
+  .room-neon .fx{left:0.000%;top:0.000%;width:100.000%;height:17.188%}
 }
