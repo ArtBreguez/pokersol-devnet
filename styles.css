@@ -22,7 +22,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 [hidden], .hidden { visibility: hidden; }
 
-body { font: 500 1rem/1.4 "Manrope", system-ui, sans-serif; color: var(--ivory); background: var(--night); height: 100dvh; overflow: hidden; -webkit-tap-highlight-color: transparent; }
+body { font: 500 1rem/1.4 "Manrope", system-ui, sans-serif; color: var(--ivory); background: var(--night); height: 100dvh; overflow: hidden; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 
 .defs { position: absolute; width: 0; height: 0; }
 
@@ -195,7 +195,7 @@ picture { display: contents; }
 .card-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transform: rotateY(180deg); transition: transform 0.42s cubic-bezier(0.3, 0.7, 0.3, 1.15); }
 .card.up .card-inner { transform: none; }
 .face, .back { position: absolute; inset: 0; border-radius: 10cqw; backface-visibility: hidden; box-shadow: 0 3cqw 9cqw rgb(0 0 0 / 0.55); overflow: hidden; }
-.face { background: linear-gradient(165deg, #fff 30%, #e9e6de); color: #16171d; fill: currentColor; transition: filter 0.3s, box-shadow 0.3s; }
+.face { background: linear-gradient(165deg, #fff 30%, #e9e6de); color: #16171d; fill: currentColor; transition: filter 0.3s, box-shadow 0.3s, visibility 0s 0.2s; }
 .face.hearts { color: #c92a32; }
 .face.diamonds { color: #1565c8; }
 .face.clubs { color: #137a42; }
@@ -206,6 +206,11 @@ picture { display: contents; }
 .big-pip { position: absolute; right: 7cqw; bottom: 8cqw; width: 58cqw; }
 .back { transform: rotateY(180deg); background: repeating-linear-gradient(45deg, transparent 0 4cqw, rgb(217 180 108 / 0.13) 4cqw 5cqw), #0b0d15; border: 3cqw solid var(--gold); display: grid; place-items: center; }
 .back svg { width: 100%; height: 100%; }
+/* Safari paints the back over the face whatever backface-visibility says, so the side turned
+   away is also hidden, halfway through the flip. A covered card is turned down, though "up". */
+.back { transition: visibility 0s 0.2s; }
+.card.up .back, .card:not(.up) .face, .hole.covered .card.up .face { visibility: hidden; }
+.hole.covered .card.up .back { visibility: visible; }
 .card.win { translate: 0 -7%; }
 .card.win .face { box-shadow: 0 0 0 5cqw var(--amber), 0 0 22cqw var(--amber); }
 .card.dim .face { filter: brightness(0.5) saturate(0.6); }
@@ -403,7 +408,16 @@ select, input:not([type="range"]) { font: inherit; color: var(--ivory); backgrou
   .brand { font-size: 0.82rem; }
   .floor { bottom: calc(var(--dock) + env(safe-area-inset-bottom)); }
   :root { --dock: 12.4rem; }
-  .stage { mask-image: linear-gradient(#000 92%, transparent); }
+  /* The room fills the width, and the table (23% to 92% of the render) sits between the tools
+     and the dock: on a short screen it is the ceiling and the rim that give way. */
+  .stage {
+    --head: calc(3.4rem + env(safe-area-inset-top));
+    --w: min(100cqw, (100cqh - var(--head) - 2rem) / 0.69 * (var(--ratio)));
+    width: var(--w);
+    top: calc((var(--head) + 100cqh) / 2 - var(--w) / (var(--ratio)) * 0.575);
+    translate: -50% 0;
+    mask-image: linear-gradient(transparent, #000 8%, #000 92%, transparent);
+  }
   .smoke i, .smoke span { left: -1.6cqw; width: 3.2cqw; height: 4.6cqw; filter: blur(0.6cqw); }
   .belongings .smoke i { left: -1cqw; width: 2cqw; height: 3cqw; }
   .smoke span { left: -4cqw; width: 8cqw; height: 9cqw; }
@@ -442,6 +456,21 @@ select, input:not([type="range"]) { font: inherit; color: var(--ivory); backgrou
 
   .dock { left: 0; width: auto; height: calc(var(--dock) + env(safe-area-inset-bottom)); justify-content: flex-end; gap: 0.4rem; padding: 0.35rem 0.6rem calc(0.55rem + env(safe-area-inset-bottom)); border-radius: 1.2rem 1.2rem 0 0; border-width: 1px 0 0; }
   .actions button { min-height: 3.5rem; }
+}
+
+/* A phone with the browser's bars showing: a tighter dock gives the table its room. */
+@media (max-aspect-ratio: 1 / 1) and (max-height: 760px) {
+  :root { --dock: 10rem; }
+  .dock { gap: 0.3rem; }
+  .strength { position: absolute; right: 0.6rem; bottom: calc(100% + 0.2rem); width: max-content; padding: 0 0.6rem; border-radius: 99px; background: var(--panel); }
+  .strength:empty { display: none; }
+  .presets button { min-height: 2rem; }
+  .sizing .chip, .sizing .take-back, .sizing .exact { height: 2.5rem; }
+  .actions button { min-height: 3.1rem; }
+}
+
+@media (max-width: 360px) {
+  .brand { font-size: 0.7rem; letter-spacing: 0.2em; }
 }
 
 @media (prefers-reduced-motion: reduce) {
