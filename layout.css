@@ -1,0 +1,79 @@
+/* Written by art/build.py from the renders' camera. Do not edit by hand. */
+.stage{--d:81.593cqw;--cy:55.50%;--ratio:1920/1080}
+.board-0{--x:-9.436cqw;--y:-4.381cqw;--w:4.409cqw;--h:6.188cqw;--tilt:29.00deg;--rz:0.0deg}
+.board-1{--x:-4.718cqw;--y:-4.381cqw;--w:4.409cqw;--h:6.188cqw;--tilt:29.00deg;--rz:0.0deg}
+.board-2{--x:0.000cqw;--y:-4.381cqw;--w:4.409cqw;--h:6.188cqw;--tilt:29.00deg;--rz:0.0deg}
+.board-3{--x:4.718cqw;--y:-4.381cqw;--w:4.409cqw;--h:6.188cqw;--tilt:29.00deg;--rz:0.0deg}
+.board-4{--x:9.436cqw;--y:-4.381cqw;--w:4.409cqw;--h:6.188cqw;--tilt:29.00deg;--rz:0.0deg}
+.pot{left:50.00%;top:44.37%}
+.headline{left:50.00%;top:58.76%}
+.seal-stage{left:50.00%;top:35.48%}
+.button-0{--x:15.884cqw;--y:10.792cqw;--w:3.494cqw;--h:3.494cqw;--tilt:65.00deg;--rz:0.0deg}
+.bet-0{--bx:50.00%;--by:63.49%;--chip:3.475cqw}
+.plate-1{left:26.97%;top:34.56%}
+.hole-1{--x:-16.147cqw;--y:-0.624cqw;--w:6.151cqw;--h:4.182cqw;--tilt:55.00deg;--rz:-81.3deg}
+.button-1{--x:-14.773cqw;--y:-3.441cqw;--w:2.476cqw;--h:2.476cqw;--tilt:65.00deg;--rz:0.0deg}
+.bet-1{--bx:41.42%;--by:52.33%;--chip:2.964cqw}
+.plate-2{left:32.08%;top:23.27%}
+.hole-2{--x:-13.511cqw;--y:-8.448cqw;--w:4.865cqw;--h:3.308cqw;--tilt:55.00deg;--rz:-113.2deg}
+.button-2{--x:-12.736cqw;--y:-5.767cqw;--w:2.310cqw;--h:2.310cqw;--tilt:65.00deg;--rz:0.0deg}
+.bet-2{--bx:42.04%;--by:44.39%;--chip:2.600cqw}
+.plate-3{left:50.00%;top:17.01%}
+.hole-3{--x:0.000cqw;--y:-12.252cqw;--w:4.240cqw;--h:2.883cqw;--tilt:55.00deg;--rz:-180.0deg}
+.button-3{--x:-4.860cqw;--y:-11.679cqw;--w:1.887cqw;--h:1.887cqw;--tilt:65.00deg;--rz:0.0deg}
+.bet-3{--bx:50.00%;--by:39.88%;--chip:2.392cqw}
+.plate-4{left:67.92%;top:23.27%}
+.hole-4{--x:13.511cqw;--y:-8.448cqw;--w:4.865cqw;--h:3.308cqw;--tilt:55.00deg;--rz:113.2deg}
+.button-4{--x:7.183cqw;--y:-9.265cqw;--w:2.059cqw;--h:2.059cqw;--tilt:65.00deg;--rz:0.0deg}
+.bet-4{--bx:57.96%;--by:44.39%;--chip:2.600cqw}
+.plate-5{left:73.03%;top:34.56%}
+.hole-5{--x:16.147cqw;--y:-0.624cqw;--w:6.151cqw;--h:4.182cqw;--tilt:55.00deg;--rz:81.3deg}
+.button-5{--x:14.773cqw;--y:-3.441cqw;--w:2.476cqw;--h:2.476cqw;--tilt:65.00deg;--rz:0.0deg}
+.bet-5{--bx:58.58%;--by:52.33%;--chip:2.964cqw}
+.pot-at{--px:50.00%;--py:44.37%}
+.person-0{left:15.990%;top:72.315%;width:67.708%;height:27.685%}
+.person-1{left:12.604%;top:6.574%;width:36.979%;height:93.426%}
+.person-2{left:20.677%;top:0.463%;width:28.333%;height:85.370%}
+.person-3{left:39.219%;top:0.000%;width:21.562%;height:70.185%}
+.person-4{left:51.354%;top:3.241%;width:27.760%;height:81.759%}
+.person-5{left:49.635%;top:3.241%;width:37.708%;height:96.759%}
+@media (max-aspect-ratio: 1/1) {
+  .stage{--d:107.225cqw;--cy:48.00%;--ratio:1080/1920}
+  .board-0{--x:-13.803cqw;--y:16.957cqw;--w:6.449cqw;--h:9.051cqw;--tilt:-1.00deg;--rz:0.0deg}
+  .board-1{--x:-6.901cqw;--y:16.957cqw;--w:6.449cqw;--h:9.051cqw;--tilt:-1.00deg;--rz:0.0deg}
+  .board-2{--x:0.000cqw;--y:16.957cqw;--w:6.449cqw;--h:9.051cqw;--tilt:-1.00deg;--rz:0.0deg}
+  .board-3{--x:6.901cqw;--y:16.957cqw;--w:6.449cqw;--h:9.051cqw;--tilt:-1.00deg;--rz:0.0deg}
+  .board-4{--x:13.803cqw;--y:16.957cqw;--w:6.449cqw;--h:9.051cqw;--tilt:-1.00deg;--rz:0.0deg}
+  .pot{left:50.00%;top:45.53%}
+  .headline{left:50.00%;top:65.20%}
+  .seal-stage{left:50.00%;top:45.88%}
+  .button-0{--x:15.817cqw;--y:42.287cqw;--w:4.698cqw;--h:4.698cqw;--tilt:35.00deg;--rz:0.0deg}
+  .bet-0{--bx:50.00%;--by:68.71%;--chip:5.183cqw}
+  .plate-1{left:26.79%;top:48.38%}
+  .hole-1{--x:-15.324cqw;--y:7.143cqw;--w:8.806cqw;--h:5.988cqw;--tilt:25.00deg;--rz:-83.1deg}
+  .button-1{--x:-14.588cqw;--y:0.302cqw;--w:3.688cqw;--h:3.688cqw;--tilt:35.00deg;--rz:0.0deg}
+  .bet-1{--bx:41.70%;--by:50.88%;--chip:4.321cqw}
+  .plate-2{left:29.68%;top:32.64%}
+  .hole-2{--x:-15.040cqw;--y:-17.292cqw;--w:7.463cqw;--h:5.075cqw;--tilt:25.00deg;--rz:-124.5deg}
+  .button-2{--x:-15.232cqw;--y:-11.014cqw;--w:3.416cqw;--h:3.416cqw;--tilt:35.00deg;--rz:0.0deg}
+  .bet-2{--bx:41.24%;--by:42.98%;--chip:3.939cqw}
+  .plate-3{left:50.00%;top:25.24%}
+  .hole-3{--x:0.000cqw;--y:-27.393cqw;--w:6.908cqw;--h:4.698cqw;--tilt:25.00deg;--rz:-180.0deg}
+  .button-3{--x:-5.824cqw;--y:-26.151cqw;--w:3.052cqw;--h:3.052cqw;--tilt:35.00deg;--rz:0.0deg}
+  .bet-3{--bx:50.00%;--by:39.36%;--chip:3.763cqw}
+  .plate-4{left:70.32%;top:32.64%}
+  .hole-4{--x:15.040cqw;--y:-17.292cqw;--w:7.463cqw;--h:5.075cqw;--tilt:25.00deg;--rz:124.5deg}
+  .button-4{--x:7.420cqw;--y:-18.737cqw;--w:3.231cqw;--h:3.231cqw;--tilt:35.00deg;--rz:0.0deg}
+  .bet-4{--bx:58.76%;--by:42.98%;--chip:3.939cqw}
+  .plate-5{left:73.21%;top:48.38%}
+  .hole-5{--x:15.324cqw;--y:7.143cqw;--w:8.806cqw;--h:5.988cqw;--tilt:25.00deg;--rz:83.1deg}
+  .button-5{--x:14.588cqw;--y:0.302cqw;--w:3.688cqw;--h:3.688cqw;--tilt:35.00deg;--rz:0.0deg}
+  .bet-5{--bx:58.30%;--by:50.88%;--chip:4.321cqw}
+  .pot-at{--px:50.00%;--py:45.53%}
+  .person-0{left:21.389%;top:71.771%;width:56.944%;height:26.719%}
+  .person-1{left:12.685%;top:39.688%;width:38.426%;height:27.552%}
+  .person-2{left:17.037%;top:22.917%;width:32.222%;height:31.562%}
+  .person-3{left:37.130%;top:16.094%;width:25.741%;height:30.260%}
+  .person-4{left:51.111%;top:24.062%;width:31.574%;height:30.156%}
+  .person-5{left:48.241%;top:38.802%;width:38.889%;height:29.271%}
+}
