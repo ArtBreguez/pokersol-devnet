@@ -1,5 +1,5 @@
 # pokersol (devnet)
 
-Versão de teste do pokersol na devnet da Solana: só o site compilado.
+Test build of pokersol on Solana devnet: the compiled site only.
 
-**Não auditado. O USDC aqui é um token de teste, sem valor. Não envie dinheiro de verdade.**
+**Not audited. The USDC here is a test token with no value. Do not send real money.**
