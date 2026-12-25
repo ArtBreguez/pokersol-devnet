@@ -1,7 +1,7 @@
 {
   "name": "pokersol",
   "short_name": "pokersol",
-  "description": "Poker where every player shuffles. No rake.",
+  "description": "Poker where every player shuffles.",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",

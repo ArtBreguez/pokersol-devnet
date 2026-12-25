@@ -1,0 +1,6 @@
+{
+  "name": "Founder's Pass",
+  "description": "Lowers the rake on your pots at pokersol tables. Devnet test item with no value.",
+  "image": "https://artbreguez.github.io/pokersol-devnet/icons/icon-180.png",
+  "attributes": [{ "trait_type": "Kind", "value": "Rake pass" }]
+}
