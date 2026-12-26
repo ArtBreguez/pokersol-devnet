@@ -1,0 +1,15 @@
+{
+ "name": "Fallen Star",
+ "description": "A slice of etched iron meteorite in a hand-forged silver mount with gold rivets. Card protector for Pokersol. Devnet test item.",
+ "image": "https://artbreguez.github.io/pokersol-devnet/meta/img/4.jpg",
+ "attributes": [
+  {
+   "trait_type": "Kind",
+   "value": "Card protector"
+  },
+  {
+   "trait_type": "Rarity",
+   "value": "Gem"
+  }
+ ]
+}

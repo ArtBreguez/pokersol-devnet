@@ -1,0 +1,15 @@
+{
+ "name": "Jade Serpent",
+ "description": "A carved jade serpent biting its tail around a pearl, on black lacquer inlaid with gold waves. Card protector for Pokersol. Devnet test item.",
+ "image": "https://artbreguez.github.io/pokersol-devnet/meta/img/3.jpg",
+ "attributes": [
+  {
+   "trait_type": "Kind",
+   "value": "Card protector"
+  },
+  {
+   "trait_type": "Rarity",
+   "value": "Gem"
+  }
+ ]
+}

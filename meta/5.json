@@ -1,0 +1,15 @@
+{
+ "name": "Mother of Pearl",
+ "description": "A compass rose in shell and onyx marquetry between gold wires, with a sapphire at its centre. Card protector for Pokersol. Devnet test item.",
+ "image": "https://artbreguez.github.io/pokersol-devnet/meta/img/5.jpg",
+ "attributes": [
+  {
+   "trait_type": "Kind",
+   "value": "Card protector"
+  },
+  {
+   "trait_type": "Rarity",
+   "value": "Gem"
+  }
+ ]
+}
