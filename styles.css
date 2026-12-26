@@ -46,6 +46,8 @@ body:has(.lobby) header { right: 0; padding-bottom: 1.4rem; background: linear-g
 .pill { font-size: 0.82rem; font-weight: 700; padding: 0.55rem 1rem; border-radius: 99px; border: 1px solid var(--hair); background: var(--panel); white-space: nowrap; }
 .pill:not(:disabled):hover { border-color: var(--gold); }
 .pill.strong { background: var(--ivory); color: var(--night); border-color: var(--ivory); font-weight: 800; }
+a.pill { display: inline-block; text-decoration: none; }
+a.pill:not(.strong) { color: inherit; }
 
 /* The stage is the render's frame: it covers the window without cutting off a seat,
    and every size inside it is relative to its width. */
