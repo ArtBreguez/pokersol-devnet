@@ -352,6 +352,7 @@ input[type="range"]::-moz-range-thumb { width: 1.1rem; height: 1.1rem; border-ra
 .tables li b { font-size: 1.2rem; }
 .tables li span { font-size: 0.85rem; color: var(--muted); }
 .tables li .pill { margin-left: auto; }
+.tables li .pill + .pill { margin-left: 0; }
 .store { list-style: none; display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
 .store li { display: grid; grid-template-columns: 3rem 1fr; align-content: start; gap: 0.3rem 0.9rem; padding: 0.9rem; border-radius: 0.9rem; background: rgb(255 255 255 / 0.04); border: 1px solid var(--hair); }
 .store li > * { grid-column: 2; }
@@ -463,7 +464,14 @@ select, input:not([type="range"]) { font: inherit; color: var(--ivory); backgrou
   /* A sheet from below, so the room stays in sight while you change it. */
   .drawer.look { top: auto; left: 0; width: auto; max-height: 62dvh; border-left: 0; border-top: 1px solid var(--hair); border-radius: 1.2rem 1.2rem 0 0; translate: 0 100%; }
   .drawer.look.open { translate: 0 0; }
-  .cashier { top: calc(3.6rem + env(safe-area-inset-top)); left: 0.5rem; right: 0.5rem; translate: none; width: auto; max-width: none; }
+  /* At the top this row would sit on the far seat, so it lives in the dock, above the early
+     choices. When the dock is full of buttons only the notice stays, up top. */
+  .cashier { top: auto; bottom: calc(env(safe-area-inset-bottom) + 6.2rem); left: 0.5rem; right: 0.5rem; translate: none; width: auto; max-width: none; gap: 0.35rem; }
+  .cashier .pill { padding-inline: 0.75rem; }
+  body:has(.dock .actions) .cashier { top: calc(3.6rem + env(safe-area-inset-top)); bottom: auto; }
+  body:has(.dock .actions) .cashier .pill { display: none; }
+  /* The shared cards, drawn larger here, reach up to the side seats' dealer button. */
+  .button-1, .button-5 { translate: -50% calc(-50% - 2.8cqw); }
 
   .dock { left: 0; width: auto; height: calc(var(--dock) + env(safe-area-inset-bottom)); justify-content: flex-end; gap: 0.4rem; padding: 0.35rem 0.6rem calc(0.55rem + env(safe-area-inset-bottom)); border-radius: 1.2rem 1.2rem 0 0; border-width: 1px 0 0; }
   .actions button { min-height: 3.5rem; }
@@ -473,6 +481,7 @@ select, input:not([type="range"]) { font: inherit; color: var(--ivory); backgrou
 @media (max-aspect-ratio: 1 / 1) and (max-height: 760px) {
   :root { --dock: 10rem; }
   .dock { gap: 0.3rem; }
+  .cashier { bottom: calc(env(safe-area-inset-bottom) + 4.4rem); }
   .strength { position: absolute; right: 0.6rem; bottom: calc(100% + 0.2rem); width: max-content; padding: 0 0.6rem; border-radius: 99px; background: var(--panel); }
   .strength:empty { display: none; }
   .presets button { min-height: 2rem; }
