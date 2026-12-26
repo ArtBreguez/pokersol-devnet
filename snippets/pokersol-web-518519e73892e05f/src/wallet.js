@@ -18,10 +18,12 @@ export function walletNames() {
   return [...wallets].filter(usable).map((w) => w.name);
 }
 
-export async function walletConnect(name) {
+// `silent` asks only for what was already allowed: nothing pops up.
+export async function walletConnect(name, silent) {
   const wallet = find(name);
-  const result = await wallet.features["standard:connect"].connect();
+  const result = await wallet.features["standard:connect"].connect(silent ? { silent } : undefined);
   const account = (result.accounts.length ? result.accounts : wallet.accounts)[0];
+  if (!account) throw new Error("no account");
   accounts.set(name, account);
   return new Uint8Array(account.publicKey);
 }

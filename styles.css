@@ -507,3 +507,8 @@ select, input:not([type="range"]) { font: inherit; color: var(--ivory); backgrou
   .bet-0 { translate: calc(-50% - 13cqw) -50%; }
   .bet-0.collecting { translate: -50% -50%; }
 }
+
+/* Until the program draws: the name, not a blank page. */
+.splash { position: fixed; inset: 0; display: grid; place-items: center; margin: 0; font: 2rem "Marcellus", serif; letter-spacing: 0.08em; opacity: 0.7; }
+.splash:not(:only-child) { display: none; }
+.broken { position: fixed; z-index: 100; left: 1rem; right: 1rem; bottom: 1rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; padding: 1rem; border-radius: 0.8rem; background: #1d0f13; border: 1px solid #b4505c; }

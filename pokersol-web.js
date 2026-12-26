@@ -1,3 +1,4 @@
+import { invite, invitedTo, showTable } from './snippets/pokersol-web-518519e73892e05f/src/page.js';
 import { walletConnect, walletSign } from './snippets/pokersol-web-518519e73892e05f/src/wallet.js';
 import * as import1 from "./snippets/pokersol-web-518519e73892e05f/src/wallet.js"
 
@@ -119,6 +120,11 @@ function __wbg_get_imports() {
             const ret = arg0.Q;
             return ret;
         },
+        __wbg___wbindgen_boolean_get_7ad5fa40acd34b97: function(arg0) {
+            const v = arg0;
+            const ret = typeof(v) === 'boolean' ? v : undefined;
+            return isLikeNone(ret) ? 0xFFFFFF : ret ? 1 : 0;
+        },
         __wbg___wbindgen_debug_string_dc1dadd35b3e7e2d: function(arg0, arg1) {
             const ret = debugString(arg1);
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
@@ -179,6 +185,9 @@ function __wbg_get_imports() {
         __wbg_body_954881276f2731ba: function(arg0) {
             const ret = arg0.body;
             return isLikeNone(ret) ? 0 : addToExternrefTable0(ret);
+        },
+        __wbg_broken_2d33f67c68d2bf2a: function() {
+            broken();
         },
         __wbg_buffer_9f1abb245400cc4c: function(arg0) {
             const ret = arg0.buffer;
@@ -460,6 +469,17 @@ function __wbg_get_imports() {
             const ret = result;
             return ret;
         },
+        __wbg_invite_c9e414edb5c9b361: function() { return handleError(function () {
+            const ret = invite();
+            return ret;
+        }, arguments); },
+        __wbg_invitedTo_267321581ba9ccb3: function(arg0) {
+            const ret = invitedTo();
+            const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+            const len1 = WASM_VECTOR_LEN;
+            getDataViewMemory0().setInt32((arg0 >>> 0) + 4 * 1, len1, true);
+            getDataViewMemory0().setInt32((arg0 >>> 0) + 4 * 0, ptr1, true);
+        },
         __wbg_key_dc8e49572b6cc25b: function(arg0, arg1) {
             const ret = arg1.key;
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
@@ -708,6 +728,9 @@ function __wbg_get_imports() {
         __wbg_set_value_20ad70ed43bdc7fd: function(arg0, arg1) {
             arg0.value = arg1;
         },
+        __wbg_showTable_7d5703710d97f349: function(arg0, arg1) {
+            showTable(getStringFromWasm0(arg0, arg1));
+        },
         __wbg_stack_575c4e0918581b9c: function(arg0, arg1) {
             const ret = arg1.stack;
             const ptr1 = passStringToWasm0(ret, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
@@ -803,8 +826,8 @@ function __wbg_get_imports() {
             const ret = arg0.view;
             return isLikeNone(ret) ? 0 : addToExternrefTable0(ret);
         },
-        __wbg_walletConnect_1c73ed2ea48cc77c: function() { return handleError(function (arg0, arg1) {
-            const ret = walletConnect(getStringFromWasm0(arg0, arg1));
+        __wbg_walletConnect_1e26dd95f1fdef42: function() { return handleError(function (arg0, arg1, arg2) {
+            const ret = walletConnect(getStringFromWasm0(arg0, arg1), arg2 !== 0);
             return ret;
         }, arguments); },
         __wbg_walletSign_9eee553c376b5b22: function() { return handleError(function (arg0, arg1, arg2, arg3, arg4, arg5) {
