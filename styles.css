@@ -527,3 +527,4 @@ select, input:not([type="range"]) { font: inherit; color: var(--ivory); backgrou
 .splash { position: fixed; inset: 0; display: grid; place-items: center; margin: 0; font: 2rem "Marcellus", serif; letter-spacing: 0.08em; opacity: 0.7; }
 .splash:not(:only-child) { display: none; }
 .broken { position: fixed; z-index: 100; left: 1rem; right: 1rem; bottom: 1rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; padding: 1rem; border-radius: 0.8rem; background: #1d0f13; border: 1px solid #b4505c; }
+.broken[role="status"] { top: calc(1rem + env(safe-area-inset-top, 0px)); bottom: auto; border-color: #6f6248; background: #17130c; }

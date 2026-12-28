@@ -18,9 +18,10 @@ const release = () =>
     .then((text) => text.trim())
     .catch(() => "");
 
-// A bar at the foot of the page with the way back to a working one.
-const offerReload = (role, english, portuguese) => {
-  if (document.querySelector(".broken")) return;
+// A bar with the way back to a working page. An alert sits at the foot; the news of a release
+// sits at the top, clear of the betting buttons, and can be put off.
+const offerReload = (role, english, portuguese, later) => {
+  if (document.querySelector(`.broken[role="${role}"]`)) return;
   const box = document.createElement("div");
   box.className = "broken";
   box.setAttribute("role", role);
@@ -35,6 +36,16 @@ const offerReload = (role, english, portuguese) => {
     location.reload();
   };
   box.append(pt ? portuguese : english, button);
+  if (later) {
+    const wait = document.createElement("button");
+    wait.className = "pill";
+    wait.textContent = pt ? "Depois" : "Later";
+    wait.onclick = () => {
+      box.remove();
+      later();
+    };
+    box.append(wait);
+  }
   document.body.append(box);
 };
 
@@ -47,11 +58,12 @@ const running = await release();
 const query = running && `?v=${running}`;
 
 // A page left open across a release may no longer understand the program: offer the new one.
+let putOff = "";
 const lookForRelease = async () => {
   if (document.visibilityState !== "visible") return;
   const served = await release();
-  if (served && running && served !== running) {
-    offerReload("status", "A new version is out.", "Saiu uma versão nova.");
+  if (served && running && served !== running && served !== putOff) {
+    offerReload("status", "A new version is out.", "Saiu uma versão nova.", () => (putOff = served));
   }
 };
 setInterval(lookForRelease, 120_000);
