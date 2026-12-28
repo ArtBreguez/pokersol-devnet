@@ -284,6 +284,7 @@ input[type="range"]::-moz-range-thumb { width: 1.1rem; height: 1.1rem; border-ra
 .sizing .exact { flex: none; width: 5.6rem; height: 2.5rem; padding: 0 0.4rem; text-align: center; font-size: 1rem; font-weight: 800; }
 
 .actions { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0.5rem; }
+.more-time { justify-self: end; min-height: 2.3rem; padding: 0 1rem; border-radius: 999px; border: 1px solid var(--amber); background: var(--panel); color: var(--amber); font-size: 0.85rem; font-weight: 800; font-variant-numeric: tabular-nums; }
 .actions button { display: grid; place-content: center; min-width: 0; min-height: 3.6rem; padding: 0.35rem; border-radius: 0.95rem; border: 1px solid rgb(255 255 255 / 0.14); font-weight: 700; line-height: 1.15; box-shadow: 0 0.6rem 1.4rem rgb(0 0 0 / 0.5), inset 0 1px 0 rgb(255 255 255 / 0.14); transition: translate 0.08s, filter 0.15s; }
 .actions button span { font-size: 0.9rem; }
 .actions button b { font-size: 1.1rem; font-weight: 800; font-variant-numeric: tabular-nums; }
@@ -452,6 +453,10 @@ select, input:not([type="range"]) { font: inherit; color: var(--ivory); backgrou
   /* Long hand names wrap, so a seat at the edge never runs off the screen. */
   .said { font-size: max(11px, 2.9cqw); width: max-content; max-width: 29cqw; white-space: normal; text-align: center; line-height: 1.2; }
   .said:not(:empty) { border-radius: 0.7rem; }
+  /* At a showdown the name sits on the foot of its own cards, clear of the seat below.
+     shortcut: at 320 px wide the upper seats' names still graze the top seat's plate. */
+  .said .kickers { display: none; }
+  .tag:not(.plate-0):has(.shown) .said { top: 0; margin: 0; translate: 0 -100%; }
   .shown { --cw: 8.8cqw; }
   .plate-1 .shown, .plate-5 .shown { margin-inline: 0; }
   .open-seat { font-size: max(12px, 3cqw); padding: 1cqw 2.6cqw; }

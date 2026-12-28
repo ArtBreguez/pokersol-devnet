@@ -1,5 +1,3 @@
-import init from "./pokersol-web.js";
-
 try {
   if (localStorage.getItem("pokersol.lang") === "pt") document.documentElement.lang = "pt-BR";
 } catch {
@@ -13,15 +11,22 @@ document.addEventListener("visibilitychange", stayAwake);
 document.addEventListener("pointerdown", stayAwake, { once: true });
 stayAwake();
 
-// The program failed to start, or died: say so and offer the way back.
-globalThis.broken = () => {
+// The release being served, never from a cache. Empty when it cannot be asked.
+const release = () =>
+  fetch("version.txt", { cache: "no-store" })
+    .then((response) => (response.ok ? response.text() : ""))
+    .then((text) => text.trim())
+    .catch(() => "");
+
+// A bar at the foot of the page with the way back to a working one.
+const offerReload = (role, english, portuguese) => {
   if (document.querySelector(".broken")) return;
-  const pt = document.documentElement.lang === "pt-BR";
   const box = document.createElement("div");
   box.className = "broken";
-  box.setAttribute("role", "alert");
+  box.setAttribute("role", role);
   const button = document.createElement("button");
   button.className = "pill strong";
+  const pt = document.documentElement.lang === "pt-BR";
   button.textContent = pt ? "Recarregar" : "Reload";
   button.onclick = async () => {
     // Fetched again past the cache: a new release half cached is one way to get here.
@@ -29,11 +34,33 @@ globalThis.broken = () => {
     await Promise.allSettled(files.map((file) => fetch(file, { cache: "reload" })));
     location.reload();
   };
-  box.append(pt ? "Algo deu errado. Recarregue para continuar." : "Something went wrong. Reload to carry on.", button);
+  box.append(pt ? portuguese : english, button);
   document.body.append(box);
 };
 
-init({ module_or_path: "./pokersol-web_bg.wasm" }).catch((error) => {
+// The program failed to start, or died: say so.
+globalThis.broken = () =>
+  offerReload("alert", "Something went wrong. Reload to carry on.", "Algo deu errado. Recarregue para continuar.");
+
+// Named after the release, so a half-cached one never mixes old files with new ones.
+const running = await release();
+const query = running && `?v=${running}`;
+
+// A page left open across a release may no longer understand the program: offer the new one.
+const lookForRelease = async () => {
+  if (document.visibilityState !== "visible") return;
+  const served = await release();
+  if (served && running && served !== running) {
+    offerReload("status", "A new version is out.", "Saiu uma versão nova.");
+  }
+};
+setInterval(lookForRelease, 120_000);
+document.addEventListener("visibilitychange", lookForRelease);
+
+try {
+  const { default: init } = await import(`./pokersol-web.js${query}`);
+  await init({ module_or_path: `./pokersol-web_bg.wasm${query}` });
+} catch (error) {
   console.error(error);
   globalThis.broken();
-});
+}
